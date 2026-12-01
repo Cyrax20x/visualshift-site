@@ -1842,9 +1842,9 @@
 }
 
 .testimonials__grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: flex;
   justify-content: center;
+  align-items: stretch;
   gap: 1.5rem;
   width: min(100%, 980px);
   margin-inline: auto;
@@ -1852,6 +1852,7 @@
 
 .testimonial-card {
   aspect-ratio: 9 / 16;
+  width: min(100%, 300px);
   max-height: 520px;
 }
 
@@ -2417,10 +2418,13 @@ html[lang="en"] .contact-glass__features {
   .testimonials__grid {
     gap: 0.75rem;
     width: 100%;
+    padding-inline: 0.25rem;
   }
 
   .testimonial-card {
-    max-height: none;
+    width: min(100%, 78vw);
+    max-width: 340px;
+    max-height: min(72vh, 620px);
     border-radius: 18px;
   }
 
