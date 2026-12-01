@@ -1061,6 +1061,10 @@
       ...data,
       email: lastLead.email,
     });
+    window.VisualShiftPixel?.trackSchedule?.({
+      content_name: "Reunion Visual Shift",
+      content_category: lastLead?.email ? "booking" : "booking_unknown",
+    });
   }
 
   function bindCalBookingEvents() {
@@ -1100,6 +1104,11 @@
       submitToNotionWorker(payload);
       await formspreePromise;
       markFormSent();
+      window.VisualShiftPixel?.trackLead?.({
+        content_name: "Trabaja con nosotros",
+        content_category: payload.flow === "plan" ? "Plan" : "Cotizacion",
+        status: goAgenda ? "agenda" : "solo_form",
+      });
       if (goAgenda) unlockAgenda();
       return true;
     } catch (err) {
@@ -1573,4 +1582,11 @@
   requestAnimationFrame(() => requestAnimationFrame(bootReveal));
   window.addEventListener("pageshow", bootReveal, { once: true });
   window.addEventListener("vs:lang", applyPlansLang);
+
+  // Meta: landing de conversión (ads → Trabaja con nosotros)
+  window.VisualShiftPixel?.trackViewContent?.({
+    content_name: "Trabaja con nosotros",
+    content_category: "planes",
+    content_type: "product",
+  });
 })();

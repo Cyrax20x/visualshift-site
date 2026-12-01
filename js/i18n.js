@@ -295,7 +295,7 @@
         "Cookie/registro de consentimiento (`vs_consent`) para no volver a preguntar en cada visita.",
       "cookiedoc.marketing.title": "Marketing (Meta)",
       "cookiedoc.marketing.body":
-        "Solo si aceptas. Usamos el píxel de Meta para medir visitas y clics hacia WhatsApp desde anuncios. Si rechazas, no cargamos ese píxel con fines de marketing.",
+        "Solo si aceptas. Usamos el píxel de Meta para medir visitas y conversiones de Trabaja con nosotros (envío del formulario y reserva de reunión). Si rechazas, no cargamos ese píxel con fines de marketing.",
       "cookiedoc.cal.title": "Agenda (Cal.com) y Meet",
       "cookiedoc.cal.body":
         "En “Trabaja con nosotros” el calendario se carga con un embed de Cal.com. Ese servicio puede fijar cookies propias para mostrar horarios, recordar zona horaria o completar la reserva. La videollamada corre en Google Meet, sujeto a las políticas de Google. Visual Shift no controla esas cookies de terceros.",
@@ -322,7 +322,7 @@
         "Idioma, recordar tu elección de privacidad y el funcionamiento básico del sitio.",
       "cookies.marketing.title": "Marketing (Meta)",
       "cookies.marketing.desc":
-        "Píxel de Meta para medir visitas y clics a WhatsApp desde anuncios.",
+        "Píxel de Meta para medir visitas y conversiones de Trabaja con nosotros (formulario y agenda).",
       "cookies.reject": "Rechazar",
       "cookies.accept": "Aceptar",
       "cookies.save": "Guardar mis cambios",
@@ -750,7 +750,7 @@
         "Consent cookie/record (`vs_consent`) so we do not ask again on every visit.",
       "cookiedoc.marketing.title": "Marketing (Meta)",
       "cookiedoc.marketing.body":
-        "Only if you accept. We use the Meta pixel to measure visits and WhatsApp clicks from ads. If you decline, we do not load that pixel for marketing.",
+        "Only if you accept. We use the Meta pixel to measure visits and Work with us conversions (form submit and meeting booking). If you decline, we do not load that pixel for marketing.",
       "cookiedoc.cal.title": "Scheduling (Cal.com) and Meet",
       "cookiedoc.cal.body":
         "On “Work with us” the calendar loads via a Cal.com embed. That service may set its own cookies to show availability, remember time zone, or complete the booking. The video call runs on Google Meet under Google's policies. Visual Shift does not control those third-party cookies.",
@@ -777,7 +777,7 @@
         "Language, remembering your privacy choice, and basic site function.",
       "cookies.marketing.title": "Marketing (Meta)",
       "cookies.marketing.desc":
-        "Meta pixel to measure visits and WhatsApp clicks from ads.",
+        "Meta pixel to measure visits and Work with us conversions (form and booking).",
       "cookies.reject": "Decline",
       "cookies.accept": "Accept",
       "cookies.save": "Save my changes",

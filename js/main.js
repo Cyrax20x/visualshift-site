@@ -8,6 +8,30 @@
     return window.VisualShiftI18n?.t?.(key) || fallback;
   }
 
+  /** Eventos estándar Meta (solo si hay consentimiento + fbq). */
+  function track(eventName, params) {
+    if (!window.fbq || !eventName) return;
+    try {
+      if (params && typeof params === "object") window.fbq("track", eventName, params);
+      else window.fbq("track", eventName);
+    } catch (_) {}
+  }
+
+  window.VisualShiftPixel = {
+    id: pixelId,
+    track,
+    trackLead(params) {
+      track("Lead", params);
+    },
+    trackSchedule(params) {
+      track("Schedule", params);
+    },
+    trackViewContent(params) {
+      track("ViewContent", params);
+    },
+  };
+
+  /** Legacy: clics a WhatsApp (páginas viejas / CTAs sueltos). Conversión principal = Lead/Schedule en planes. */
   function trackContact(event) {
     const link = event.target.closest("a[href*='wa.me/']");
     if (link && window.fbq) window.fbq("track", "Contact");
@@ -122,7 +146,7 @@
                 <strong data-i18n="cookies.marketing.title">${t("cookies.marketing.title", "Marketing (Meta)")}</strong>
                 <span data-i18n="cookies.marketing.desc">${t(
                   "cookies.marketing.desc",
-                  "Píxel de Meta para medir visitas y clics a WhatsApp desde anuncios."
+                  "Píxel de Meta para medir visitas y conversiones de Trabaja con nosotros (formulario y agenda)."
                 )}</span>
               </span>
               <input type="checkbox" id="vs-cookie-marketing" ${current === "accepted" ? "checked" : ""} aria-label="${t("cookies.marketing.title", "Marketing (Meta)")}">
