@@ -18,6 +18,5 @@
   }
 
   // Producción — Cloudflare Worker
-  // TODO DNS: CNAME api.visualshift.site → visual-shift-notion-lead.xabielt15.workers.dev (proxied)
-  w.VS_API_BASE = "https://visual-shift-notion-lead.xabielt15.workers.dev";
+  w.VS_API_BASE = "https://api.visualshift.site";
 })(window);
