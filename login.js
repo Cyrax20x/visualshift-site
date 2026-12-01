@@ -142,7 +142,7 @@
       }
       markLoginSuccess(data.role);
     } catch {
-      showError("No se pudo conectar con el puente (:8787).");
+      showError("No se pudo conectar. Probá de nuevo.");
       if (submitBtn) submitBtn.disabled = false;
     }
   });
