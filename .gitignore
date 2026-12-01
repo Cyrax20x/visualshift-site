@@ -1,2 +1,5 @@
-# Drafts internos — no publicar hasta que estén listos
+# Drafts / local-only
 _preview/
+
+# Wrangler local cache
+workers/**/.wrangler/
