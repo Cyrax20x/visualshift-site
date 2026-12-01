@@ -132,14 +132,14 @@
       "video.unmute": "Activar audio",
       "video.volume": "Volumen",
 
-      "cta.eyebrow": "Contacto",
+      "cta.eyebrow": "Trabaja con nosotros",
       "cta.line1": "Tu proyecto,",
       "cta.line2": "en manos",
       "cta.line3": "profesionales.",
       "cta.f1": "Respuesta en menos de 24h",
       "cta.f2": "Editores especializados",
       "cta.f3": "Cotizaciones a medida",
-      "cta.btn": "Contactar Ahora",
+      "cta.btn": "Trabaja con nosotros",
 
       "footer.social": "Redes sociales",
       "footer.privacy": "Políticas de privacidad",
@@ -587,14 +587,14 @@
       "video.unmute": "Unmute audio",
       "video.volume": "Volume",
 
-      "cta.eyebrow": "Contact",
+      "cta.eyebrow": "Work with us",
       "cta.line1": "Your project,",
       "cta.line2": "in professional",
       "cta.line3": "hands.",
       "cta.f1": "Reply within 24h",
       "cta.f2": "Specialized editors",
       "cta.f3": "Custom quotes",
-      "cta.btn": "Contact Now",
+      "cta.btn": "Work with us",
 
       "footer.social": "Social networks",
       "footer.privacy": "Privacy policy",
