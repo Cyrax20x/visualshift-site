@@ -1,0 +1,15 @@
+# Copiar a .dev.vars (gitignored) para `wrangler dev`
+NOTION_TOKEN=
+NOTION_DATABASE_ID=
+RESEND_API_KEY=
+MAIL_FROM=Visual Shift <visualcontat@gmail.com>
+MAIL_SOCIO_EMAIL=
+MAIL_CLOSER_EMAIL=
+CLAIM_SECRET=
+PUBLIC_BASE_URL=http://127.0.0.1:8787
+LEAD_PAGE_URL=http://127.0.0.1:5173/_preview/lead.html
+ADMIN_PIN=
+CAL_API_KEY=
+REMINDER_HOURS=6
+# JSON en una sola línea: [{"id":"closer-x","username":"ABC12345","name":"Nombre Apellido","pin":"ABC123","active":true}]
+CLOSERS_JSON=

@@ -1,4 +1,8 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
+Disallow: /login.html
+Disallow: /lead.html
+Disallow: /profile.html
+Disallow: /admin.html
 
 Sitemap: https://visualshift.site/sitemap.xml

@@ -1,0 +1,114 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Admin | Visual Shift</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/img/favicon-32.png?v=4" type="image/png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/animations.css?v=20261128slot">
+  <link rel="stylesheet" href="css/components.css?v=20261128slot">
+  <link rel="stylesheet" href="lead.css?v=31">
+  <link rel="stylesheet" href="auth.css?v=19">
+</head>
+<body class="page-lead-claim page-auth">
+  <div class="morph-bg" aria-hidden="true">
+    <div class="blob-premium blob-premium--1"></div>
+    <div class="blob-premium blob-premium--2"></div>
+    <div class="morph-bg__veil"></div>
+  </div>
+
+  <header class="lead-top">
+    <a class="lead-top__brand" href="index.html" aria-label="Visual Shift">
+      <img src="assets/img/logo-horizontal.png" alt="Visual Shift">
+    </a>
+    <nav class="auth-nav" aria-label="Admin">
+      <div class="auth-nav__session auth-session-bar" id="admin-session-bar" hidden>
+        <div class="auth-nav__profile">
+          <span class="auth-nav__avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="8" r="3.5"/>
+              <path d="M5.5 19.5c1.6-3.2 4-4.8 6.5-4.8s4.9 1.6 6.5 4.8"/>
+            </svg>
+          </span>
+          <span class="auth-nav__who">Admin</span>
+        </div>
+        <button type="button" class="auth-nav__logout-btn" id="btn-admin-logout">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M10 7V6a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2v-1"/>
+            <path d="M15 12H3m0 0 3-3m-3 3 3 3"/>
+          </svg>
+          <span>Cerrar sesión</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="lead-main lead-main--wide">
+    <div class="lead-shell" data-state="ready">
+      <p class="lead-status" id="admin-status">Cargando…</p>
+
+      <article class="lead-card glass-minimal auth-card is-visible" id="admin-panel" hidden>
+        <header class="lead-card__head">
+          <p class="lead-card__eyebrow">Overview</p>
+          <h1 class="lead-card__title">Closers</h1>
+          <p class="auth-lede" id="admin-stats"></p>
+        </header>
+
+        <ul class="auth-closer-list" id="admin-closer-list"></ul>
+
+        <section class="auth-drill" id="admin-drill" hidden>
+          <div class="auth-drill__head">
+            <h2 class="auth-drill__title" id="drill-title">Detalle</h2>
+            <button type="button" class="auth-nav__btn" id="drill-back">Volver</button>
+          </div>
+          <div class="auth-filters" id="drill-filters">
+            <button type="button" class="auth-filter is-active" data-filter="all">Todos</button>
+            <button type="button" class="auth-filter" data-filter="active">Activos</button>
+            <button type="button" class="auth-filter" data-filter="cerrado">Cerrados</button>
+            <button type="button" class="auth-filter" data-filter="perdido">Perdidos</button>
+          </div>
+          <ul class="auth-lead-list" id="drill-list"></ul>
+          <p class="auth-empty" id="drill-empty" hidden>Sin leads.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer lead-site-foot">
+    <div class="footer__inner">
+      <div class="footer__copy">© 2026 Visual Shift</div>
+      <nav class="footer__social" aria-label="Redes sociales">
+        <a href="https://www.instagram.com/visual_shift_/" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none"></circle>
+          </svg>
+        </a>
+        <a href="https://www.facebook.com/visualshiftt" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+            <path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H8v3h3v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"></path>
+          </svg>
+        </a>
+        <a href="https://www.tiktok.com/@visual_shift_" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+            <path d="M16.5 3c.4 2.4 2 4.2 4.5 4.6v2.6c-1.5-.1-2.9-.6-4.1-1.5v5.7c0 3.5-2.8 6.3-6.3 6.3S4.3 18 4.3 14.4c0-3.5 2.8-6.3 6.3-6.3.4 0 .8 0 1.2.1v2.8c-.4-.2-.8-.2-1.2-.2-2 0-3.5 1.6-3.5 3.6s1.6 3.5 3.5 3.5 3.5-1.6 3.5-3.5V3h2.4z"></path>
+          </svg>
+        </a>
+      </nav>
+      <div class="footer__meta">
+        <a href="legal.html" class="footer__legal" data-i18n="footer.legal">Legal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="api-base.js?v=1"></script>
+  <script src="admin.js?v=10"></script>
+</body>
+</html>
