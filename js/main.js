@@ -31,12 +31,6 @@
     },
   };
 
-  /** Legacy: clics a WhatsApp (páginas viejas / CTAs sueltos). Conversión principal = Lead/Schedule en planes. */
-  function trackContact(event) {
-    const link = event.target.closest("a[href*='wa.me/']");
-    if (link && window.fbq) window.fbq("track", "Contact");
-  }
-
   function readConsent() {
     try {
       const raw = window.localStorage.getItem(consentKey);
@@ -59,8 +53,6 @@
     if (window.fbq) {
       window.fbq("consent", "grant");
       window.fbq("track", "PageView");
-      document.removeEventListener("click", trackContact, true);
-      document.addEventListener("click", trackContact, true);
       return;
     }
     !(function (f, b, e, v, n, t, s) {
@@ -83,12 +75,10 @@
     window.fbq("init", pixelId);
     window.fbq("consent", "grant");
     window.fbq("track", "PageView");
-    document.addEventListener("click", trackContact, true);
   }
 
   function revokeMarketing() {
     if (window.fbq) window.fbq("consent", "revoke");
-    document.removeEventListener("click", trackContact, true);
     ["_fbp", "_fbc"].forEach((name) => {
       document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; SameSite=Lax";
     });
