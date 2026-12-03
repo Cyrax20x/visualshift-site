@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TikTok OAuth · Visual Shift</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.45; color: #111; }
+    code { background: #f2f2f2; padding: 0.15em 0.35em; border-radius: 4px; word-break: break-all; }
+    .ok { color: #0a7; }
+    .err { color: #c00; }
+  </style>
+</head>
+<body>
+  <h1>TikTok OAuth</h1>
+  <p id="msg">Procesando…</p>
+  <p id="detail"></p>
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var code = params.get("code");
+      var err = params.get("error");
+      var desc = params.get("error_description") || "";
+      var state = params.get("state") || "";
+      var msg = document.getElementById("msg");
+      var detail = document.getElementById("detail");
+      var local = "http://127.0.0.1:8788/callback" + location.search;
+
+      if (err) {
+        msg.className = "err";
+        msg.textContent = "Error de autorización: " + err;
+        detail.textContent = desc;
+        return;
+      }
+      if (!code) {
+        msg.className = "err";
+        msg.textContent = "No llegó el code. Revisá el redirect URI en TikTok Developers.";
+        return;
+      }
+
+      msg.className = "ok";
+      msg.textContent = "Code recibido. Reenviando al script local…";
+      detail.innerHTML = "Si no se abre solo, andá a <a href=\"" + local + "\">" + local + "</a><br><br>Code: <code>" + code + "</code>";
+
+      // Bridge HTTPS (portal) → localhost (script VS_REDES)
+      location.replace(local);
+    })();
+  </script>
+</body>
+</html>
