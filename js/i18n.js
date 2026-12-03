@@ -149,20 +149,20 @@
 
       "legal.eyebrow": "Legal",
       "legal.title": "Legal",
-      "legal.updated": "Última actualización: 30 de noviembre de 2026",
+      "legal.updated": "Última actualización: 3 de diciembre de 2026",
       "legal.toc.privacy": "Privacidad",
       "legal.toc.cookies": "Cookies",
       "legal.toc.terms": "Términos",
 
       "terms.eyebrow": "Legal",
       "terms.title": "Términos y condiciones",
-      "terms.updated": "Última actualización: 30 de noviembre de 2026",
+      "terms.updated": "Última actualización: 3 de diciembre de 2026",
       "terms.accept.title": "Aceptación",
       "terms.accept.body":
         "Al usar visualshift.site, enviar el formulario “Trabaja con nosotros” o contratar servicios de Visual Shift, aceptas estos términos. Si no estás de acuerdo, no uses el sitio ni solicites trabajo.",
       "terms.who.title": "Quiénes somos y qué ofrecemos",
       "terms.who.body":
-        "Visual Shift es una agencia de edición y postproducción de video (contenido corto, largo o ambos). Los servicios concretos, plazos y alcance se confirman por cotización o por el plan de suscripción acordado.",
+        "Visual Shift es una agencia de edición y postproducción de video (contenido corto, largo o ambos). Los servicios concretos, plazos y alcance se confirman por cotización o por el plan de suscripción acordado. También operamos herramientas internas para publicar y gestionar contenido en cuentas propias o de clientes en plataformas como TikTok, Instagram, Facebook y YouTube, siempre con la autorización correspondiente.",
       "terms.modes.title": "Cotización y suscripción",
       "terms.modes.li1":
         "Cotización: proyectos puntuales o volumen variable. El precio y el alcance se cierran por escrito (reunión, email o propuesta).",
@@ -212,13 +212,13 @@
 
       "privacy.eyebrow": "Legal",
       "privacy.title": "Políticas de privacidad",
-      "privacy.updated": "Última actualización: 30 de noviembre de 2026",
+      "privacy.updated": "Última actualización: 3 de diciembre de 2026",
       "privacy.who.title": "Quiénes somos",
       "privacy.who.body":
-        "Visual Shift es una agencia de edición de video. Esta política explica cómo tratamos datos personales cuando usas visualshift.site, envías una solicitud o agendas una reunión, y cuando un propietario de canal autoriza la herramienta interna canal-yt.",
+        "Visual Shift es una agencia de edición de video. Esta política explica cómo tratamos datos personales cuando usas visualshift.site, envías una solicitud o agendas una reunión, cuando un propietario de canal autoriza la herramienta interna canal-yt, y cuando usamos APIs de plataformas sociales (TikTok, Meta) para publicar o gestionar contenido autorizado.",
       "privacy.scope.title": "Ámbito",
       "privacy.scope.body":
-        "Aplica al sitio público, al formulario “Trabaja con nosotros”, a la agenda de reunión y a canal-yt. No cubre sitios de terceros a los que enlazamos; cada uno tiene su propia política.",
+        "Aplica al sitio público, al formulario “Trabaja con nosotros”, a la agenda de reunión, a canal-yt y a las herramientas internas de publicación en redes (TikTok Content Posting API y Meta Business Suite / Graph cuando corresponda). No cubre sitios de terceros a los que enlazamos; cada uno tiene su propia política.",
       "privacy.leads.title": "Solicitudes y reuniones",
       "privacy.leads.intro":
         "Si completas el formulario o reservas una reunión, podemos tratar:",
@@ -271,6 +271,26 @@
         'El uso que hace Google de los datos se rige por la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a>.',
       "privacy.canal.yt3":
         'El uso de la información recibida de las APIs de Google cumple con la <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Política de Datos del Usuario de los Servicios de las APIs de Google</a>, incluidos los requisitos de Uso Limitado.',
+      "privacy.social.title": "Publicación en redes (TikTok y Meta)",
+      "privacy.social.body":
+        "Visual Shift usa herramientas internas (no apps públicas para terceros) para publicar y gestionar contenido en cuentas propias o de clientes en TikTok, Instagram y Facebook, solo con autorización del titular de cada cuenta.",
+      "privacy.social.dataIntro": "Según la plataforma y los permisos concedidos, podemos tratar:",
+      "privacy.social.li1":
+        "Identificadores de cuenta o página, nombre público y tokens de acceso necesarios para publicar.",
+      "privacy.social.li2":
+        "Metadatos de publicación (título, descripción, hashtags, estado de carga) y el archivo de video o imagen que se envía a la plataforma.",
+      "privacy.social.li3":
+        "Respuestas de la API sobre el resultado de la publicación (éxito, error o ID del contenido).",
+      "privacy.social.use":
+        "Esos datos se usan únicamente para subir, programar o corregir publicaciones encargadas o de la propia agencia, y para diagnóstico técnico. No se venden ni se usan para publicidad de terceros.",
+      "privacy.social.store":
+        "Los tokens y registros técnicos se guardan en el entorno de trabajo de Visual Shift mientras la autorización esté vigente. Si se revoca el acceso o termina el encargo, se dejan de usar y se eliminan en un plazo razonable (como máximo 30 días), o antes si lo pedís.",
+      "privacy.social.tiktok":
+        'Para TikTok, el uso de la Content Posting API se rige además por los <a href="https://www.tiktok.com/legal/page/eea/terms-of-service/en" target="_blank" rel="noopener noreferrer">Términos de Servicio de TikTok</a> y la <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/en" target="_blank" rel="noopener noreferrer">Política de Privacidad de TikTok</a>.',
+      "privacy.social.meta":
+        "Para Instagram y Facebook, la publicación operativa se hace principalmente con Meta Business Suite; si en el futuro se usan APIs de Meta, el tratamiento seguirá los términos y políticas de Meta vigentes y los permisos que el titular conceda.",
+      "privacy.social.revoke":
+        "El titular puede revocar el acceso desde la configuración de la app o cuenta en TikTok / Meta, o pidiendo a Visual Shift que desconecte la integración.",
       "privacy.rights.title": "Tus derechos y contacto",
       "privacy.rights.body":
         'Puedes pedir información, corrección o eliminación de tus datos, o retirar el consentimiento de cookies de marketing, desde Preferencias de cookies en el pie o escribiendo a <a href="contacto.html">visualshift.site/contacto</a>.',
@@ -280,7 +300,7 @@
 
       "cookiedoc.eyebrow": "Legal",
       "cookiedoc.title": "Política de cookies",
-      "cookiedoc.updated": "Última actualización: 30 de noviembre de 2026",
+      "cookiedoc.updated": "Última actualización: 3 de diciembre de 2026",
       "cookiedoc.what.title": "Qué son las cookies",
       "cookiedoc.what.body":
         "Son pequeños archivos o tecnologías similares que el sitio (o un servicio embebido) guarda en tu navegador para recordar preferencias, mantener una sesión o medir visitas.",
@@ -604,20 +624,20 @@
 
       "legal.eyebrow": "Legal",
       "legal.title": "Legal",
-      "legal.updated": "Last updated: November 30, 2026",
+      "legal.updated": "Last updated: December 3, 2026",
       "legal.toc.privacy": "Privacy",
       "legal.toc.cookies": "Cookies",
       "legal.toc.terms": "Terms",
 
       "terms.eyebrow": "Legal",
       "terms.title": "Terms and conditions",
-      "terms.updated": "Last updated: November 30, 2026",
+      "terms.updated": "Last updated: December 3, 2026",
       "terms.accept.title": "Acceptance",
       "terms.accept.body":
         "By using visualshift.site, submitting the “Work with us” form, or hiring Visual Shift, you accept these terms. If you disagree, do not use the site or request work.",
       "terms.who.title": "Who we are and what we offer",
       "terms.who.body":
-        "Visual Shift is a video editing and post-production agency (short-form, long-form, or both). Specific services, timelines, and scope are confirmed by quote or by the agreed subscription plan.",
+        "Visual Shift is a video editing and post-production agency (short-form, long-form, or both). Specific services, timelines, and scope are confirmed by quote or by the agreed subscription plan. We also operate internal tools to publish and manage content on our own or client accounts on platforms such as TikTok, Instagram, Facebook, and YouTube, always with the corresponding authorization.",
       "terms.modes.title": "Quote and subscription",
       "terms.modes.li1":
         "Quote: one-off projects or variable volume. Price and scope are closed in writing (meeting, email, or proposal).",
@@ -667,13 +687,13 @@
 
       "privacy.eyebrow": "Legal",
       "privacy.title": "Privacy policy",
-      "privacy.updated": "Last updated: November 30, 2026",
+      "privacy.updated": "Last updated: December 3, 2026",
       "privacy.who.title": "Who we are",
       "privacy.who.body":
-        "Visual Shift is a video editing agency. This policy explains how we handle personal data when you use visualshift.site, submit a request or book a meeting, and when a channel owner authorizes the internal canal-yt tool.",
+        "Visual Shift is a video editing agency. This policy explains how we handle personal data when you use visualshift.site, submit a request or book a meeting, when a channel owner authorizes the internal canal-yt tool, and when we use social platform APIs (TikTok, Meta) to publish or manage authorized content.",
       "privacy.scope.title": "Scope",
       "privacy.scope.body":
-        "It covers the public site, the “Work with us” form, meeting scheduling, and canal-yt. It does not cover third-party sites we link to; each has its own policy.",
+        "It covers the public site, the “Work with us” form, meeting scheduling, canal-yt, and internal social publishing tools (TikTok Content Posting API and Meta Business Suite / Graph where applicable). It does not cover third-party sites we link to; each has its own policy.",
       "privacy.leads.title": "Requests and meetings",
       "privacy.leads.intro":
         "If you fill out the form or book a meeting, we may process:",
@@ -726,6 +746,26 @@
         'Google\'s use of data is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.',
       "privacy.canal.yt3":
         'Use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.',
+      "privacy.social.title": "Social publishing (TikTok and Meta)",
+      "privacy.social.body":
+        "Visual Shift uses internal tools (not public apps for third parties) to publish and manage content on our own or client accounts on TikTok, Instagram, and Facebook, only with authorization from each account holder.",
+      "privacy.social.dataIntro": "Depending on the platform and granted permissions, we may process:",
+      "privacy.social.li1":
+        "Account or page identifiers, public name, and access tokens needed to publish.",
+      "privacy.social.li2":
+        "Publication metadata (title, description, hashtags, upload status) and the video or image file sent to the platform.",
+      "privacy.social.li3":
+        "API responses about the publication result (success, error, or content ID).",
+      "privacy.social.use":
+        "That data is used only to upload, schedule, or correct commissioned or agency publications, and for technical diagnostics. It is not sold or used for third-party advertising.",
+      "privacy.social.store":
+        "Tokens and technical logs are kept in Visual Shift's work environment while authorization remains active. If access is revoked or the engagement ends, they stop being used and are deleted within a reasonable time (at most 30 days), or sooner on request.",
+      "privacy.social.tiktok":
+        'For TikTok, use of the Content Posting API is also governed by the <a href="https://www.tiktok.com/legal/page/eea/terms-of-service/en" target="_blank" rel="noopener noreferrer">TikTok Terms of Service</a> and the <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/en" target="_blank" rel="noopener noreferrer">TikTok Privacy Policy</a>.',
+      "privacy.social.meta":
+        "For Instagram and Facebook, day-to-day publishing is mainly done with Meta Business Suite; if Meta APIs are used later, processing will follow Meta's then-current terms and policies and the permissions the account holder grants.",
+      "privacy.social.revoke":
+        "The account holder can revoke access from the app or account settings in TikTok / Meta, or by asking Visual Shift to disconnect the integration.",
       "privacy.rights.title": "Your rights and contact",
       "privacy.rights.body":
         'You can request information, correction, or deletion of your data, or withdraw marketing cookie consent, from Cookie preferences in the footer or by writing to <a href="contacto.html">visualshift.site/contacto</a>.',
@@ -735,7 +775,7 @@
 
       "cookiedoc.eyebrow": "Legal",
       "cookiedoc.title": "Cookie policy",
-      "cookiedoc.updated": "Last updated: November 30, 2026",
+      "cookiedoc.updated": "Last updated: December 3, 2026",
       "cookiedoc.what.title": "What cookies are",
       "cookiedoc.what.body":
         "They are small files or similar technologies that the site (or an embedded service) stores in your browser to remember preferences, keep a session, or measure visits.",
