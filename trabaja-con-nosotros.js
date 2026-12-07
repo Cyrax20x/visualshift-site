@@ -1038,7 +1038,12 @@
     }).catch((err) => console.warn("[planes] Notion booking:", err));
   }
 
+  let bookingHandled = false;
+
   function onBookingSuccessful(detail) {
+    // Cal dispara bookingSuccessful + bookingSuccessfulV2; un solo Schedule/Notion
+    if (bookingHandled) return;
+    bookingHandled = true;
     const data = detail?.data || detail || {};
     modal?.classList.add("is-booked");
     calEmbed?.classList.add("is-booked");
