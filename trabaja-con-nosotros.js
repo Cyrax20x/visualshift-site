@@ -1586,7 +1586,7 @@
   // Meta: landing de conversión (ads → Trabaja con nosotros)
   window.VisualShiftPixel?.trackViewContent?.({
     content_name: "Trabaja con nosotros",
-    content_category: "planes",
+    content_category: "trabaja-con-nosotros",
     content_type: "product",
   });
 })();
