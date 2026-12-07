@@ -49,12 +49,26 @@
       cookieName + "=" + value + "; expires=" + expires + "; path=/; SameSite=Lax; max-age=31536000";
   }
 
-  function loadMetaPixel() {
-    if (window.fbq) {
+  function firePageView() {
+    if (!window.fbq) return;
+    try {
       window.fbq("consent", "grant");
       window.fbq("track", "PageView");
+    } catch (_) {}
+  }
+
+  function loadMetaPixel() {
+    // Ya inicializado: solo grant + PageView (NO revoke — eso descartaba eventos en Meta)
+    if (window.__vsPixelReady) {
+      firePageView();
       return;
     }
+    if (window.fbq && window.fbq.callMethod) {
+      window.__vsPixelReady = true;
+      firePageView();
+      return;
+    }
+
     !(function (f, b, e, v, n, t, s) {
       if (f.fbq) return;
       n = f.fbq = function () {
@@ -68,13 +82,23 @@
       t = b.createElement(e);
       t.async = true;
       t.src = v;
+      t.onload = function () {
+        window.__vsPixelReady = true;
+        try {
+          window.fbq("consent", "grant");
+          // Re-track por si el primer PageView quedó en cola con consent raro
+          window.fbq("track", "PageView");
+        } catch (_) {}
+      };
       s = b.getElementsByTagName(e)[0];
       s.parentNode.insertBefore(t, s);
     })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
-    window.fbq("consent", "revoke");
+
+    // Usuario ya aceptó: init + grant. Nunca revoke en este path.
     window.fbq("init", pixelId);
     window.fbq("consent", "grant");
     window.fbq("track", "PageView");
+    window.__vsPixelReady = true;
   }
 
   function revokeMarketing() {
