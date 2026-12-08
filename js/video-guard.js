@@ -86,7 +86,6 @@
       lockVideoEl(video);
 
       // Gallery playback is owned by initGalleryPlayback — never autoplay here.
-      // Testimonials stay paused until the user hits play.
       if (manual || galleryLive || opts.autoplay === false) {
         video.pause();
       } else if (
@@ -141,7 +140,7 @@
     const blockMediaMenu = (e) => {
       const t = e.target;
       if (!t) return;
-      if (t.closest?.("video, .video-card, .testimonial-card, .gallery-item")) {
+      if (t.closest?.("video, .video-card, .gallery-item")) {
         e.preventDefault();
         return false;
       }

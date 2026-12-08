@@ -361,6 +361,10 @@
       "label.ad": "Publicitario",
       "label.travel": "Viajes",
       "label.docPodcast": "Documental · Podcast",
+      "label.personalBrand": "Marca personal",
+      "label.realEstate": "Real Estate",
+      "label.fitness": "Fitness",
+      "label.finance": "Finanzas",
 
       "contact.eyebrow": "WhatsApp",
       "contact.lead":
@@ -836,6 +840,10 @@
       "label.ad": "Commercial",
       "label.travel": "Travel",
       "label.docPodcast": "Documentary · Podcast",
+      "label.personalBrand": "Personal brand",
+      "label.realEstate": "Real Estate",
+      "label.fitness": "Fitness",
+      "label.finance": "Finance",
 
       "contact.eyebrow": "WhatsApp",
       "contact.lead":
